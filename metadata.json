@@ -1,0 +1,6 @@
+{
+  "name": "T-Strip — Scrolling Terminal Multiplexer",
+  "description": "Landing page for T-Strip (tst), a Niri-inspired scrolling terminal multiplexer written in Go with persistent sessions, workspaces, Overview mode, Vault pane registry, and Vim visual copy mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
